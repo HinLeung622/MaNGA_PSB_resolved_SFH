@@ -3,7 +3,7 @@ Link to paper:
 
 This repository contains 3 scripts in the folder `scripts`. Together, they reproduce figures 5, 6, 7 and 9 of the paper.
 
-Some of the data required for these scripts are not stored here. They can be found at []. After downloading files from there, the file struction should look like the following:
+Some of the data required for these scripts are not stored here. They can be found at https://doi.org/10.17630/009bb751-d000-4404-b397-9e4ed6dd72bf. After downloading files from there, the file struction should look like the following:
 ```
 .
 ├── data
