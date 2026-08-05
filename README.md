@@ -1,9 +1,11 @@
 # Publicly available scripts associated with Leung et al. 2026b (MaNGA)
-Link to paper: 
+
+Link to paper: [https://ui.adsabs.harvard.edu/abs/2026MNRAS.tmp.1257L/abstract](https://ui.adsabs.harvard.edu/abs/2026MNRAS.tmp.1257L/abstract)
 
 This repository contains 3 scripts in the folder `scripts`. Together, they reproduce figures 5, 6, 7 and 9 of the paper.
 
-Some of the data required for these scripts are not stored here. They can be found at https://doi.org/10.17630/009bb751-d000-4404-b397-9e4ed6dd72bf. After downloading files from there, the file struction should look like the following:
+Some of the data required for these scripts are not stored here. They can be found at [https://doi.org/10.17630/009bb751-d000-4404-b397-9e4ed6dd72bf](https://doi.org/10.17630/009bb751-d000-4404-b397-9e4ed6dd72bf). After downloading files from there, the file struction should look like the following:
+
 ```
 .
 ├── data
@@ -30,3 +32,4 @@ Some of the data required for these scripts are not stored here. They can be fou
     ├── maps_plots.ipynb
     └── fig9_radially_binned_SFH.ipynb
 ```
+
